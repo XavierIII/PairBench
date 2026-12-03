@@ -1,0 +1,55 @@
+{
+  "prevalence": 0.34375,
+  "additive": {
+    "average_precision": 0.43460878284180027,
+    "brier": 0.23651141876794654
+  },
+  "interaction": {
+    "average_precision": 0.7362941477112886,
+    "brier": 0.1541866452721631
+  },
+  "random": [
+    {
+      "observations": 128,
+      "average_precision": 0.6534818080574446,
+      "brier": 0.20676951523482842
+    },
+    {
+      "observations": 192,
+      "average_precision": 0.689800641395752,
+      "brier": 0.17523685148556475
+    },
+    {
+      "observations": 256,
+      "average_precision": 0.6782920547195065,
+      "brier": 0.181088699156553
+    },
+    {
+      "observations": 320,
+      "average_precision": 0.6682443574222011,
+      "brier": 0.1883712254079893
+    }
+  ],
+  "uncertain": [
+    {
+      "observations": 128,
+      "average_precision": 0.6534818080574446,
+      "brier": 0.20676951523482842
+    },
+    {
+      "observations": 192,
+      "average_precision": 0.7021041942048397,
+      "brier": 0.1854671799454376
+    },
+    {
+      "observations": 256,
+      "average_precision": 0.7192493163281191,
+      "brier": 0.17260511629546302
+    },
+    {
+      "observations": 320,
+      "average_precision": 0.7138674760865764,
+      "brier": 0.1712872120998671
+    }
+  ]
+}
